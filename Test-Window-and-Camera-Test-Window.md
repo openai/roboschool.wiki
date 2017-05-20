@@ -15,7 +15,7 @@ In this window, you can:
 
 The wireframe cage you see in the center when you open Test Window, is a ruler to show zero coordinates position, height of 1, horizontal distance of 1. Distance between running lanes is 1 meter.
 
-![Test Window JPG](../img/test-window.jpg)
+![Test Window JPG](img/test-window.jpg)
 
 
 If you close the window, `env.render("human")` will start returning False.
@@ -42,6 +42,6 @@ depth_array     = np.fromstring(depth, dtype=np.float32).reshape( (160,100,1) )
 labeling_array  = np.fromstring(labeling, dtype=np.uint8).reshape( (160,100,1) )
 ```
 
-![Camera Test Window JPG](../img/camera-test-window.png)
+![Camera Test Window JPG](img/camera-test-window.png)
 
 Labeling is broken now, but it's expected to recover, once environments with RGB observations appear.
