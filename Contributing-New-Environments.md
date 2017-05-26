@@ -1,4 +1,4 @@
-We will accept new contributed environments, however, we need to ensure that they add value.
+We will sometimes accept new contributed environments, if the contributor shows that they add value (and not clutter).
 
 Points that make a new environment welcome are as follows:
 
